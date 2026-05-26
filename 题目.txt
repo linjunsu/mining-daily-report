@@ -1,0 +1,13 @@
+题 #2  · 
+主题 24h 用 MCP 协议搭一个 '矿权日报 Agent'
+按 MCP (Model Context Protocol) 协议, 实现至少 3 个 MCP server + 1 个 Agent client, 组合成"矿权日报"Agent:
+#	MCP server	必须工具	备注
+1	mining-news-mcp	search(query, days) · fetch_article(url)	新闻聚合
+2	mineral-pdf-mcp	extract_resources(pdf_url) — NI 43-101 Indicated/Inferred 储量	PDF 解析
+3	lme-price-mcp	get_price(commodity, date) · get_trend(commodity, days)	价格行情
+交付清单
+•	Agent 主流程 (你自己设计): 输入 "给我生成一份关于 Pilbara 锂矿的今日简报", 输出 Markdown 简报 (新闻摘要 + 储量数据 + 价格走势 + 风险提示) + 引用源链接
+•	3 个 MCP server (Python or TypeScript, 你选)
+•	1 个 client 端的 Agent 编排 (LangGraph / 自写 ReAct / 你的方案)
+•	mcp-config.json — 可直接接到 Claude Desktop / Cursor 验证
+•	RUN.md — 我们能在 5 分钟内跑起来 (含一条 docker-compose)

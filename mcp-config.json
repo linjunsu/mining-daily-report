@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "mining-news-mcp": {
+      "command": "python",
+      "args": ["-m", "servers.mining_news_mcp.server"],
+      "env": {
+        "NEWS_PROVIDER": "mock"
+      }
+    },
+    "mineral-pdf-mcp": {
+      "command": "python",
+      "args": ["-m", "servers.mineral_pdf_mcp.server"]
+    },
+    "lme-price-mcp": {
+      "command": "python",
+      "args": ["-m", "servers.lme_price_mcp.server"],
+      "env": {
+        "PRICE_PROVIDER": "mock"
+      }
+    }
+  }
+}
